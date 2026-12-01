@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-01T01:44:46.852410",
+  "generated_at": "2026-12-01T18:40:02.711864",
   "details": [
     {
       "name": "sports",
       "score": 0.5,
-      "summary": "Mock analysis for sports: value=0.57, signal=hold, conf=0.5",
-      "signal": "hold"
+      "summary": "Mock analysis for sports: value=0.95, signal=buy, conf=0.95",
+      "signal": "buy"
     },
     {
       "name": "stocks",
-      "score": 0.359,
-      "summary": "AAPL closed at $354.00 (-1.41% today) \u2014 signal=sell",
-      "signal": "sell"
+      "score": 0.473,
+      "summary": "AAPL closed at $349.99 (-0.27% today) \u2014 signal=hold",
+      "signal": "hold"
     },
     {
       "name": "forex",
       "score": 0.5,
-      "summary": "Mock analysis for forex: value=0.64, signal=hold, conf=0.5",
-      "signal": "hold"
+      "summary": "Mock analysis for forex: value=0.28, signal=sell, conf=0.72",
+      "signal": "sell"
     },
     {
       "name": "crypto",
-      "score": 0.426,
-      "summary": "Top coin: Bitcoin (BTC), price $59422, 24h change -0.74%, signal=sell",
-      "signal": "sell"
+      "score": 0.891,
+      "summary": "Top coin: Bitcoin (BTC), price $60607, 24h change 3.91%, signal=buy",
+      "signal": "buy"
     },
     {
       "name": "social",
       "score": 0.5,
-      "summary": "Mock analysis for social: value=0.62, signal=hold, conf=0.5",
+      "summary": "Mock analysis for social: value=0.52, signal=hold, conf=0.5",
       "signal": "hold"
     },
     {
       "name": "music",
       "score": 0.5,
-      "summary": "Mock analysis for music: value=0.02, signal=sell, conf=0.98",
+      "summary": "Mock analysis for music: value=0.17, signal=sell, conf=0.83",
       "signal": "sell"
     }
   ]
