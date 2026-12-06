@@ -1,71 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T19:48:31.524240Z",
-    "domain": "stocks",
-    "score": 0.439
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.524240Z",
-    "domain": "crypto",
-    "score": 0.121
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651720",
-    "domain": "sports",
-    "score": 0.5,
-    "signal": "buy"
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651730",
-    "domain": "stocks",
-    "score": 0.439,
-    "signal": "sell"
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651732",
-    "domain": "forex",
-    "score": 0.5,
-    "signal": "sell"
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651733",
-    "domain": "crypto",
-    "score": 0.121,
-    "signal": "sell"
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651735",
-    "domain": "social",
-    "score": 0.5,
-    "signal": "hold"
-  },
-  {
-    "timestamp": "2026-11-12T19:48:31.651736",
-    "domain": "music",
-    "score": 0.5,
-    "signal": "buy"
-  },
-  {
-    "timestamp": "2026-11-13T06:19:52.201352Z",
-    "domain": "sports",
-    "score": 0.5
-  },
-  {
-    "timestamp": "2026-11-13T06:19:52.201352Z",
-    "domain": "forex",
-    "score": 0.5
-  },
-  {
-    "timestamp": "2026-11-13T06:19:52.201352Z",
-    "domain": "social",
-    "score": 0.5
-  },
-  {
-    "timestamp": "2026-11-13T06:19:52.201352Z",
-    "domain": "music",
-    "score": 0.5
-  },
-  {
     "timestamp": "2026-11-13T06:19:52.201352Z",
     "domain": "stocks",
     "score": 0.418
@@ -2750,5 +2684,71 @@
     "domain": "music",
     "score": 0.5,
     "signal": "sell"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "sports",
+    "score": 0.5
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "forex",
+    "score": 0.5
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "social",
+    "score": 0.5
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "music",
+    "score": 0.5
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "stocks",
+    "score": 0.389
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.898872Z",
+    "domain": "crypto",
+    "score": 0.215
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980366",
+    "domain": "sports",
+    "score": 0.5,
+    "signal": "hold"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980374",
+    "domain": "stocks",
+    "score": 0.389,
+    "signal": "sell"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980376",
+    "domain": "forex",
+    "score": 0.5,
+    "signal": "sell"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980377",
+    "domain": "crypto",
+    "score": 0.215,
+    "signal": "sell"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980378",
+    "domain": "social",
+    "score": 0.5,
+    "signal": "hold"
+  },
+  {
+    "timestamp": "2026-12-06T07:08:34.980379",
+    "domain": "music",
+    "score": 0.5,
+    "signal": "buy"
   }
 ]
