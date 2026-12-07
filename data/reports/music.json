@@ -1,8 +1,8 @@
 {
-  "summary": "Mock analysis for music: value=0.12, signal=sell, conf=0.88",
+  "summary": "Mock analysis for music: value=0.13, signal=sell, conf=0.87",
   "signal": "sell",
-  "confidence": 0.88,
+  "confidence": 0.87,
   "time_horizon_days": 7,
-  "generated_at": "2026-12-07T00:58:40.143240Z",
+  "generated_at": "2026-12-07T09:38:51.904988Z",
   "agent": "music"
 }
