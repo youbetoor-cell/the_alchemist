@@ -1,8 +1,8 @@
 {
-  "summary": "Mock analysis for social: value=0.18, signal=sell, conf=0.82",
+  "summary": "Mock analysis for social: value=0.05, signal=sell, conf=0.95",
   "signal": "sell",
-  "confidence": 0.82,
+  "confidence": 0.95,
   "time_horizon_days": 7,
-  "generated_at": "2026-12-07T09:38:51.904632Z",
+  "generated_at": "2026-12-07T23:36:40.619922Z",
   "agent": "social"
 }

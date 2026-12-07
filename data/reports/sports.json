@@ -1,8 +1,8 @@
 {
-  "summary": "Mock analysis for sports: value=0.82, signal=buy, conf=0.82",
+  "summary": "Mock analysis for sports: value=0.96, signal=buy, conf=0.96",
   "signal": "buy",
-  "confidence": 0.82,
+  "confidence": 0.96,
   "time_horizon_days": 7,
-  "generated_at": "2026-12-07T09:38:51.836456Z",
+  "generated_at": "2026-12-07T23:36:40.463698Z",
   "agent": "sports"
 }
