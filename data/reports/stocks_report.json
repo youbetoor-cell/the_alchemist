@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:05:22.377455Z",
+  "generated_at": "2026-12-16T22:54:21.076415Z",
   "ticker": "AAPL",
-  "price_usd": 324.7449951171875,
-  "change_1d": -0.5603665379896292,
-  "signal": "sell",
-  "summary": "AAPL closed at $324.74 (-0.56% today) \u2014 signal=sell",
-  "score": 0.444
+  "price_usd": 326.57000732421875,
+  "change_1d": -0.0015325369747907012,
+  "signal": "hold",
+  "summary": "AAPL closed at $326.57 (-0.00% today) \u2014 signal=hold",
+  "score": 0.5
 }
