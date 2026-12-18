@@ -1,8 +1,8 @@
 {
-  "summary": "Mock analysis for forex: value=0.67, signal=buy, conf=0.67",
+  "summary": "Mock analysis for forex: value=0.91, signal=buy, conf=0.91",
   "signal": "buy",
-  "confidence": 0.67,
+  "confidence": 0.91,
   "time_horizon_days": 7,
-  "generated_at": "2026-12-17T21:48:22.098341Z",
+  "generated_at": "2026-12-18T01:13:08.342240Z",
   "agent": "forex"
 }
