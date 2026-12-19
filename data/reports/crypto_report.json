@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T19:31:02.696951Z",
+  "generated_at": "2026-12-19T22:47:07.768436Z",
   "top_coin": "Bitcoin",
   "symbol": "BTC",
-  "price_usd": 47001,
-  "change_24h": 2.77862,
+  "price_usd": 47161,
+  "change_24h": 2.89236,
   "signal": "buy",
-  "summary": "Top coin: Bitcoin (BTC), price $47001, 24h change 2.78%, signal=buy",
-  "score": 0.778
+  "summary": "Top coin: Bitcoin (BTC), price $47161, 24h change 2.89%, signal=buy",
+  "score": 0.789
 }
