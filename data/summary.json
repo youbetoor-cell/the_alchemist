@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T04:43:50.006944",
+  "generated_at": "2026-12-25T05:39:53.373112",
   "details": [
     {
       "name": "sports",
       "score": 0.5,
-      "summary": "Mock analysis for sports: value=0.05, signal=sell, conf=0.95",
+      "summary": "Mock analysis for sports: value=0.17, signal=sell, conf=0.83",
       "signal": "sell"
     },
     {
@@ -16,25 +16,25 @@
     {
       "name": "forex",
       "score": 0.5,
-      "summary": "Mock analysis for forex: value=0.21, signal=sell, conf=0.79",
-      "signal": "sell"
+      "summary": "Mock analysis for forex: value=0.42, signal=hold, conf=0.5",
+      "signal": "hold"
     },
     {
       "name": "crypto",
-      "score": 0.959,
-      "summary": "Top coin: Bitcoin (BTC), price $49324, 24h change 4.59%, signal=buy",
+      "score": 0.997,
+      "summary": "Top coin: Bitcoin (BTC), price $49709, 24h change 4.97%, signal=buy",
       "signal": "buy"
     },
     {
       "name": "social",
       "score": 0.5,
-      "summary": "Mock analysis for social: value=0.76, signal=buy, conf=0.76",
+      "summary": "Mock analysis for social: value=0.83, signal=buy, conf=0.83",
       "signal": "buy"
     },
     {
       "name": "music",
       "score": 0.5,
-      "summary": "Mock analysis for music: value=0.45, signal=hold, conf=0.5",
+      "summary": "Mock analysis for music: value=0.58, signal=hold, conf=0.5",
       "signal": "hold"
     }
   ]
