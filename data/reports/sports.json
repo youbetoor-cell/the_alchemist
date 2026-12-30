@@ -1,8 +1,8 @@
 {
-  "summary": "Mock analysis for sports: value=0.56, signal=hold, conf=0.5",
+  "summary": "Mock analysis for sports: value=0.45, signal=hold, conf=0.5",
   "signal": "hold",
   "confidence": 0.5,
   "time_horizon_days": 7,
-  "generated_at": "2026-12-29T18:31:00.990828Z",
+  "generated_at": "2026-12-30T00:05:59.325235Z",
   "agent": "sports"
 }
